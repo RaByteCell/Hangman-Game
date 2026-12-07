@@ -12,7 +12,7 @@ body {
   align-items: center;
   justify-content: center;
   min-height: 100vh;
-  background: #5eba72;
+  background: #768fe0;
 }
 .container {
   display: flex;
@@ -84,7 +84,7 @@ body {
   font-weight: 600;
   border-radius: 4px;
   text-transform: uppercase;
-  background: #5eba72;
+  background: #80bef1;
 }
 .keyboard button {
   padding: 7px;
@@ -95,7 +95,7 @@ body {
   opacity: 0.6;
 }
 :where(.game-modal, .keyboard) button:hover {
-  background: #8df3a3;
+  background: #00488b;
 }
 .game-modal {
   position: fixed;
@@ -143,7 +143,7 @@ body {
   font-weight: 500;
 }
 .game-modal p b {
-  color: #5eba72;
+  color: #b04ebd;
   font-weight: 600;
 }
 .game-modal button {
