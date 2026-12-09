@@ -47,7 +47,7 @@ cd Hangman-Game
 
 Danach einfach die Datei **`index.html`** im Browser öffnen (Doppelklick).
 
-> 💡 Tipp: In VS Code geht es noch bequemer mit der Erweiterung **Live Server** – Rechtsklick auf `index.html` → *Open with Live Server*.
+> 💡 Tipp: In VS Code geht es noch bequemer mit der Erweiterung **Live Server** – Rechtsklick auf `index.html` → _Open with Live Server_.
 
 ---
 
@@ -88,12 +88,12 @@ Hangman-Game/
 
 Die Spiellogik steckt in `scripts/script.js` und besteht aus vier Funktionen:
 
-| Funktion | Aufgabe |
-|---|---|
-| `getRandomWord()` | Zieht ein zufälliges Wort + Hinweis aus `wordList` und startet die Runde |
-| `resetGame()` | Setzt alles auf Anfang: Zähler auf 0, leere Buchstabenfelder, Tasten wieder aktiv, Fenster ausblenden |
-| `initGame(button, letter)` | Wird bei jedem Tastenklick aufgerufen – prüft den Buchstaben und ob gewonnen/verloren wurde |
-| `gameOver(isVictory)` | Zeigt das Ende-Fenster mit passendem Text, GIF und Lösungswort |
+| Funktion                   | Aufgabe                                                                                               |
+| -------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `getRandomWord()`          | Zieht ein zufälliges Wort + Hinweis aus `wordList` und startet die Runde                              |
+| `resetGame()`              | Setzt alles auf Anfang: Zähler auf 0, leere Buchstabenfelder, Tasten wieder aktiv, Fenster ausblenden |
+| `initGame(button, letter)` | Wird bei jedem Tastenklick aufgerufen – prüft den Buchstaben und ob gewonnen/verloren wurde           |
+| `gameOver(isVictory)`      | Zeigt das Ende-Fenster mit passendem Text, GIF und Lösungswort                                        |
 
 ### Ablauf
 
@@ -117,7 +117,7 @@ Seite lädt
 
 - **Tastatur per Schleife:** Statt 26 Buttons ins HTML zu schreiben, erzeugt eine `for`-Schleife sie automatisch. `String.fromCharCode(97)` wandelt die Zahl 97 in den Buchstaben `"a"` um.
 - **Leere Felder erzeugen:** `currentWord.split("").map(() => '<li class="letter"></li>')` erstellt für jeden Buchstaben des Wortes ein leeres Feld.
-- **Gewinn erkennen mit `Set`:** `new Set("banane")` ergibt `{b, a, n, e}` – also nur die *verschiedenen* Buchstaben. Hat man so viele richtige Buchstaben gesammelt, ist das Wort vollständig.
+- **Gewinn erkennen mit `Set`:** `new Set("banane")` ergibt `{b, a, n, e}` – also nur die _verschiedenen_ Buchstaben. Hat man so viele richtige Buchstaben gesammelt, ist das Wort vollständig.
 - **Bilder durchnummeriert:** Durch `` `images/hangman-${wrongGuessCount}.svg` `` passt das Bild automatisch zur Anzahl der Fehler.
 
 ---
@@ -134,32 +134,6 @@ Seite lädt
 ```
 
 ⚠️ Wörter bitte **kleingeschrieben** und **ohne Umlaute oder ß** eintragen – die Bildschirmtastatur enthält nur die Buchstaben a–z.
-
----
-
-## 📚 Was ich gelernt habe
-
-Dieses Projekt habe ich nach einem Tutorial nachgebaut und dabei geübt:
-
-- Elemente mit `document.querySelector()` auswählen
-- HTML mit JavaScript erzeugen und verändern (`createElement`, `innerText`, `innerHTML`)
-- Auf Klicks reagieren mit `addEventListener()`
-- Arrays und Objekte verwenden (`wordList`, `forEach`, `map`, `includes`)
-- Zufallszahlen mit `Math.random()` und `Math.floor()`
-- Template-Strings mit `` `${...}` ``
-- Ein- und Ausblenden über CSS-Klassen (`classList.add` / `classList.remove`)
-
----
-
-## 💡 Ideen für später
-
-- [ ] Eingabe auch über die echte Tastatur (`keydown`-Event)
-- [ ] Umlaute (ä, ö, ü) unterstützen
-- [ ] Punkte- oder Serien-Zähler
-- [ ] Schwierigkeitsstufen (kurze / lange Wörter)
-- [ ] Spiel über GitHub Pages online stellen
-
----
 
 ## 👤 Autorin
 
